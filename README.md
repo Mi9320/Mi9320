@@ -18,7 +18,7 @@ These are independent portfolio projects using public datasets and, where indica
 | Toronto Urban Data Pipeline | 64,659 road segments, 25 ward polygons and automated PDF map exports | [Code](https://github.com/Mi9320/toronto-urban-data-pipeline) · [StoryMap](https://storymaps.arcgis.com/stories/996384606ee94739b46b4deaf5e4b1f1) |
 | MTO Engineering Survey Validator | Prototype CAD coordinate reference and schema checks | [Code](https://github.com/Mi9320/MTO-Engineering-Survey-Validator) |
 | Rail Corridor Compliance Audit | Rail asset inventory and spatial ETL | [Code](https://github.com/Mi9320/Rail-Corridor-Compliance-Audit) |
-| Downtown Ottawa Municipal Asset Inspection | Four asset types, geodatabase, Field Maps, Survey123 and simulated inspections | Documentation link pending |
+| Downtown Ottawa Municipal Asset Inspection | Four asset types, geodatabase, Field Maps, Survey123 and simulated inspections | [Case study](https://mi9320.github.io/Mi9320/projects/municipal-asset-inspection.html) · [StoryMap](https://arcg.is/LW1rP5) |
 | Ottawa Vision Zero | Vulnerable road user risk mapping | [StoryMap](https://storymaps.arcgis.com/stories/0f4734efb7d54ab6bf10f5b9f488b952) |
 | Niagara Falls Site Selection | High-density development suitability analysis | [Dashboard](https://www.arcgis.com/apps/dashboards/b451207a304e45a2add688382af2cecf) |
 
