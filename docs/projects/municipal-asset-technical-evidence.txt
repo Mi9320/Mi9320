@@ -1,0 +1,270 @@
+MUNICIPAL ASSET INSPECTION & MANAGEMENT GIS SYSTEM
+DOWNTOWN OTTAWA
+
+Project Author: Ibrahim Mirza
+Project Type: Independent GIS Portfolio Demonstration
+
+PUBLIC PROJECT
+https://arcg.is/LW1rP5
+
+PROJECT OBJECTIVE
+Demonstrate an end-to-end GIS workflow for
+municipal asset inventory management, digital
+inspections, quality control and dashboard reporting.
+
+STUDY AREA
+Centretown, Sandy Hill, Lowertown East
+and Lowertown West, Ottawa, Ontario.
+
+DATA SOURCE
+City of Ottawa open municipal asset data.
+Ottawa Neighbourhood Study boundaries.
+
+MUNICIPAL ASSETS
+Catch Basins: 6,310
+Street Trees: 6,626
+Fire Hydrants: 982
+Sidewalk Segments: 1,745
+
+Total: 15,663
+
+INSPECTION DATA
+Initial simulated inspections: 100
+Additional Survey123 test: 1
+Final hosted inspection count: 101
+
+ESRI TECHNOLOGIES
+ArcGIS Pro
+File Geodatabase
+ArcPy / Python
+ArcGIS Online
+ArcGIS Map Viewer
+ArcGIS Field Maps
+ArcGIS Survey123 Connect
+Arcade Expressions
+ArcGIS Dashboards
+ArcGIS StoryMaps
+
+PROJECT WORKFLOW
+1. Obtain municipal asset datasets.
+2. Define the Downtown Ottawa study area.
+3. Process and validate the spatial data.
+4. Design a geodatabase and inspection schema.
+5. Generate and validate simulated inspections.
+6. Publish hosted feature layers.
+7. Configure web maps and Field Maps.
+8. Develop a Survey123 inspection form.
+9. Connect Field Maps and Survey123 using Arcade.
+10. Test inspection submission.
+11. Build an interactive dashboard.
+12. Publish the project StoryMap.
+
+COORDINATE SYSTEM
+NAD 1983 (CSRS) UTM Zone 18N
+EPSG: 2959
+
+LIMITATIONS
+Inspection findings are simulated.
+No actual municipal field inspections were conducted.
+The project is not an official City of Ottawa system.
+It is a portfolio prototype, not a production deployment.
+
+PROJECT DOCUMENTATION
+The public ArcGIS StoryMap is the primary
+presentation of the completed project.
+
+The existing PDF is an earlier draft export.
+
+======================================================================
+
+INSPECTION SPATIAL QA/QC
+
+Inspection ID: INS-CB-0001
+Asset ID: IN62624
+Asset Type: Catch Basin
+Inspection Data: Simulated
+Inspection Date: 2026-10-30
+
+Spatial Verification:
+Tool: Select By Location
+Relationship: Intersect
+Input: AssetInspections
+Selecting Feature: CatchBasins (IN62624)
+
+Result: 1 inspection selected
+Assessment: Passed 2D spatial intersection check
+
+Limitations:
+Z-coordinate equality not verified.
+Inspection condition and severity are simulated.
+No actual field inspection was conducted.
+
+======================================================================
+
+Dataset: SidewalkSegments_Downtown
+Total records: 1745
+Coordinate system: NAD 1983 (CSRS) UTM Zone 18N
+
+Length statistics:
+Minimum: 0.114575 m
+Maximum: 845.480618 m
+Mean: 103.843643 m
+Total: 181207.157147 m
+
+QA/QC findings:
+OBJECTID 279: Extremely short segment (0.115 m).
+Original source OBJECTID: 30159.
+Present in original municipal data.
+Status: Flagged for further validation.
+
+OBJECTIDs 516, 1037, 1573:
+Lengths greater than 500 m.
+Visual inspection: Follow apparent road alignments.
+Status: No obvious geometry issue observed.
+
+No features deleted or modified.
+
+======================================================================
+
+MUNICIPAL ASSET INSPECTION & MANAGEMENT GIS SYSTEM
+SIMULATED INSPECTION QA/QC REPORT
+
+Study Area: Downtown Ottawa (4 neighbourhoods)
+Coordinate System: NAD 1983 (CSRS) UTM Zone 18N
+EPSG: 2959
+
+Municipal Asset Inventory: 15,663
+Simulated Inspection Records: 100
+
+Inspection Distribution:
+Catch Basin: 25
+Street Tree: 25
+Fire Hydrant: 25
+Sidewalk: 25
+
+Severity Distribution:
+Low: 8
+Medium: 18
+High: 49
+Critical: 25
+
+Maintenance Actions:
+No Action Required: 8
+Monitor: 18
+Maintenance Required: 74
+
+QA/QC Results:
+Unique inspection IDs: 100
+Invalid asset references: 0
+Spatial location mismatches: 0
+Missing analysis values: 0
+All records labelled Simulated Data: Yes
+
+Limitations:
+Inspection observations are synthetic.
+Severity rules are project-specific demonstration rules.
+Results do not describe actual municipal asset conditions.
+Spatial verification does not establish survey accuracy.
+Actual field inspections have not been conducted.
+
+======================================================================
+
+MUNICIPAL ASSET INSPECTION & MANAGEMENT GIS SYSTEM
+SURVEY123 TEST INSPECTION ADDENDUM
+
+Study Area: Downtown Ottawa, Ontario
+
+PURPOSE
+Document the additional Survey123 inspection test
+performed after the original 100-record QA/QC report.
+
+ORIGINAL DATASET
+Simulated inspections: 100
+Original QA/QC: Passed
+
+SURVEY123 TEST
+Additional test submissions: 1
+Asset Type: Sidewalk
+Test Asset ID: SW-000017
+
+FINAL HOSTED INSPECTION COUNT
+Total Records: 101
+
+Catch Basin: 25
+Street Tree: 25
+Fire Hydrant: 25
+Sidewalk: 26
+
+SEVERITY DISTRIBUTION
+Low: 8
+Medium: 18
+High: 50
+Critical: 25
+
+MAINTENANCE ACTIONS
+No Action Required: 8
+Monitor: 18
+Maintenance Required: 75
+
+TEST OBSERVATIONS
+Survey123 form submission: Successful
+Inspection appeared in hosted data: Yes
+Inspection location visually checked: Yes
+
+LIMITATIONS
+The additional submission was a workflow test,
+not an actual municipal field inspection.
+
+The original programmatic QA/QC results apply to
+the first 100 records. A full automated QA/QC
+rerun on all 101 records has not been documented.
+
+======================================================================
+
+MUNICIPAL ASSET INSPECTION & MANAGEMENT GIS SYSTEM
+PYTHON / ARCPY DOCUMENTATION
+
+FILE:
+Municipal_Inspection_Automation_History.py
+
+PURPOSE:
+Historical record of Python and ArcPy commands
+used to generate and validate simulated inspections.
+
+SOFTWARE:
+ArcGIS Pro Python Environment
+ArcPy
+
+FUNCTIONS:
+- Inspect geodatabase structure
+- Check asset counts and spatial references
+- Select municipal asset samples
+- Generate simulated inspection records
+- Calculate inspection severity
+- Assign maintenance action categories
+- Validate coded-value domains
+- Check duplicate inspection identifiers
+- Validate asset references and locations
+- Back up inspection data
+- Insert and verify inspection records
+
+ORIGINAL RESULTS:
+100 simulated inspections
+25 inspections per asset type
+0 invalid asset references
+0 location mismatches
+
+IMPORTANT:
+This file is a historical development transcript.
+
+DO NOT RUN THE COMPLETE FILE AGAIN.
+
+It contains database-writing operations,
+including an InsertCursor.
+
+It also includes earlier testing errors
+followed by corrected code.
+
+The additional Survey123 inspection test,
+which increased the hosted total to 101,
+is not part of this Python script.
