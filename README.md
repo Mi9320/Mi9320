@@ -13,7 +13,7 @@ These are independent portfolio projects using public datasets and, where indica
 | Project | Demonstrated workflow | Explore |
 |---|---|---|
 | Ottawa Microclimate & Canopy Analytics | Tree inventory, satellite imagery, NDVI and surface temperature across 116 neighbourhoods | [Code](https://github.com/Mi9320/ottawa-microclimate-analytics) · [Dashboard](https://www.arcgis.com/apps/dashboards/801e9deb8ad349afabfbf8baad8b318c) |
-| Municipal Utility Network QA/QC | FME validation, ArcPy PASS/FAIL classification, exception reporting | [Code](https://github.com/Mi9320/Utility-Network-Asset-QA-Pipeline) · [Dashboard](https://www.arcgis.com/apps/dashboards/0619306fb6ec40c691bb2becd51f8ad5) |
+| Municipal Utility Network QA/QC | 3,696 assets audited; FME validation, ArcPy PASS/FAIL reporting; 77 flags in final run | [Case study](https://mi9320.github.io/Mi9320/projects/municipal-utility-network-qa.html) · [Code](https://github.com/Mi9320/Utility-Network-Asset-QA-Pipeline) · [Dashboard](https://www.arcgis.com/apps/dashboards/0619306fb6ec40c691bb2becd51f8ad5) |
 | Toronto Urban Data Pipeline | 64,659 road segments, 25 ward polygons and automated PDF map exports | [Code](https://github.com/Mi9320/toronto-urban-data-pipeline) · [StoryMap](https://storymaps.arcgis.com/stories/996384606ee94739b46b4deaf5e4b1f1) |
 | Downtown Ottawa Municipal Asset Inspection | Four asset types, geodatabase, Field Maps, Survey123 and simulated inspections | [Case study](https://mi9320.github.io/Mi9320/projects/municipal-asset-inspection.html) · [StoryMap](https://arcg.is/LW1rP5) |
 
