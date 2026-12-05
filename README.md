@@ -1,5 +1,9 @@
 # Ibrahim Mirza | GIS & Geospatial Portfolio
 
+[![View my GIS portfolio website](https://img.shields.io/badge/VIEW_MY_GIS_PORTFOLIO-176B59?style=for-the-badge&logo=github&logoColor=white)](https://mi9320.github.io/Mi9320/)
+
+**[Explore my GIS portfolio website →](https://mi9320.github.io/Mi9320/)** — project case studies, maps, dashboards and technical workflows.
+
 **Ottawa, Ontario, Canada** · Open to entry-level and contract GIS opportunities
 
 Engineering graduate with Canadian graduate certificates in Environmental Management & Assessment and Project Management. My GIS coursework and independent projects focus on municipal infrastructure, environmental mapping, spatial data quality, and automation.
