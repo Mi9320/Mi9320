@@ -1,0 +1,26 @@
+UTILITY NETWORK ASSET QA/QC PIPELINE
+QA Summary Report — Ward 13 Toronto Centre
+Generated: 2026-05-08 19:54
+
+ERROR COUNT BY TYPE (as recorded)
+INVALID_MATERI     7
+INVALID_YEAR      17
+NULL_ATTRIBUTE    53
+
+ERROR COUNT BY FEATURE CLASS
+Water_Mains_W13   24
+Water_Valves_W13  53
+
+QA STATUS SUMMARY
+Water_Mains_W13   PASS: 1433   FAIL: 24
+Water_Valves_W13  PASS: 2186   FAIL: 53
+
+TOTAL FEATURES: 3696
+TOTAL ERRORS: 77
+TOTAL CLEAN: 3619
+ERROR RATE: 2.1%
+
+Transcribed from QA_Summary_Report_2(1).txt. The dashboard categorizes
+the 53 valve flags into diameter, valve type and combined exceptions;
+the report uses the aggregate NULL_ATTRIBUTE label. Counts are unchanged.
+Independent portfolio data-quality audit, not physical network condition.
