@@ -42,7 +42,7 @@ These are independent portfolio projects using public datasets and, where indica
 
 - Environmental Management & Assessment — Ontario College Graduate Certificate, Algonquin College, 2025
 - Project Management — Ontario College Graduate Certificate, Algonquin College, 2023
-- Bachelor's degree in Engineering — India, 2022
+- Bachelor's degree in Petroleum Engineering — India, 2022
 
 **Relevant GIS coursework:** GIS and Spatial Data Foundations; Environmental Map Design (coursework descriptions as listed in resume).
 
